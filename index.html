@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Boda civil — Ramon &amp; Mahugriffel</title>
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="favicon.png">
+<meta property="og:title" content="Boda civil — Ramon &amp; Mahugriffel">
+<meta property="og:description" content="Miércoles 23 de diciembre de 2026, 5:00 PM, en nuestra casa — 3804 Knotty Pine St, St. Cloud, Florida.">
+<meta property="og:image" content="https://cegarraperezfamily.github.io/boda-ramon-mahugriffel/cover.jpeg">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cegarraperezfamily.github.io/boda-ramon-mahugriffel/">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: #f6f2ea;
+    color: #3c4542;
+    font-family: Georgia, 'Palatino Linotype', 'Book Antiqua', 'Times New Roman', serif;
+    line-height: 1.6;
+    padding: 24px 14px 48px;
+  }
+  .card {
+    max-width: 680px;
+    margin: 0 auto;
+    background: #fffdf8;
+    border: 1px solid #d8c9a3;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 6px 30px rgba(90, 75, 50, 0.12);
+  }
+  .cover { display: block; width: 100%; height: 340px; object-fit: cover; object-position: center 30%; }
+  .body { padding: 34px 44px 40px; text-align: center; }
+  @media (max-width: 560px) { .body { padding: 28px 22px 32px; } .cover { height: 250px; } }
+
+  .monogram { display: flex; align-items: center; justify-content: center; gap: 14px; color: #a5873f; font-size: 15px; letter-spacing: 4px; }
+  .monogram::before, .monogram::after { content: ""; width: 52px; height: 1px; background: #c9a86a; }
+  .kicker { margin-top: 14px; font-size: 13px; letter-spacing: 5px; color: #7d8891; text-transform: uppercase; }
+  h1 { margin-top: 10px; font-size: 44px; line-height: 1.15; font-weight: 600; color: #2e3a3a; }
+  h1 .amp { color: #a5873f; font-style: italic; font-weight: 400; }
+  @media (max-width: 560px) { h1 { font-size: 34px; } }
+
+  .verse { margin-top: 18px; font-style: italic; font-size: 17px; color: #5c6b66; max-width: 520px; margin-left: auto; margin-right: auto; }
+  .divider { display: flex; align-items: center; justify-content: center; gap: 12px; margin: 24px 0 6px; color: #c9a86a; }
+  .divider::before, .divider::after { content: ""; width: 70px; height: 1px; background: #d8c9a3; }
+  .divider span { font-size: 13px; }
+
+  .date-row { display: flex; align-items: center; justify-content: center; gap: 18px; margin-top: 14px; }
+  .date-row .wd { font-size: 13px; letter-spacing: 4px; color: #5c6b66; border-top: 1px solid #d8c9a3; border-bottom: 1px solid #d8c9a3; padding: 6px 10px; text-transform: uppercase; }
+  .date-row .day { font-size: 64px; line-height: 1; font-weight: 700; color: #33608c; }
+  .time-line { margin-top: 4px; font-size: 15px; letter-spacing: 2px; color: #a5873f; }
+  .countdown { margin-top: 16px; font-size: 14px; letter-spacing: 2px; color: #7d8891; text-transform: uppercase; }
+  .countdown b { color: #33608c; font-size: 16px; }
+
+  section { text-align: left; margin-top: 36px; }
+  h2 { font-size: 24px; color: #2e3a3a; display: flex; align-items: center; gap: 14px; font-weight: 600; }
+  h2::after { content: ""; flex: 1; height: 1px; background: #d8c9a3; }
+  .place { margin-top: 12px; font-size: 16px; }
+  .place b { color: #2e3a3a; }
+  .place .addr { color: #7d8891; }
+  .place p { margin-top: 6px; color: #5c6b66; }
+  .place .links { margin-top: 10px; font-size: 15px; }
+  .place .links a { color: #33608c; }
+
+  .program { margin-top: 14px; }
+  .prog-row { display: flex; gap: 18px; padding: 14px 0; border-bottom: 1px dashed #d8c9a3; }
+  .prog-row:last-child { border-bottom: none; }
+  .prog-time { min-width: 74px; font-weight: 700; color: #33608c; font-size: 15px; padding-top: 2px; }
+  .prog-row h3 { font-size: 17px; color: #2e3a3a; }
+  .prog-row p { font-size: 15px; color: #5c6b66; }
+
+  .details-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 14px; }
+  @media (max-width: 560px) { .details-grid { grid-template-columns: 1fr; } }
+  .detail-card { background: #f8f4ec; border: 1px solid #e3d9c2; border-radius: 12px; padding: 16px 18px; }
+  .detail-card h3 { font-size: 16px; color: #2e3a3a; margin-bottom: 4px; }
+  .detail-card p { font-size: 14.5px; color: #5c6b66; }
+
+  .rsvp { margin-top: 36px; background: #edf2f5; border-radius: 14px; padding: 28px 24px; text-align: center; }
+  .rsvp h2 { justify-content: center; font-size: 26px; }
+  .rsvp h2::after { display: none; }
+  .rsvp p { margin-top: 8px; font-size: 15.5px; color: #5c6b66; }
+  .wa-buttons { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin-top: 20px; }
+  .wa-btn {
+    display: inline-block;
+    background: #22a35a;
+    color: #ffffff;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    padding: 14px 28px;
+    border-radius: 999px;
+  }
+  .wa-btn:hover { background: #1d8f4e; }
+  .rsvp .closing { margin-top: 18px; font-size: 16px; color: #5c6b66; }
+
+  footer { margin-top: 36px; text-align: center; }
+  footer .wish { font-style: italic; font-size: 19px; color: #5c6b66; }
+  footer .names { margin-top: 6px; font-size: 13px; letter-spacing: 5px; color: #7d8891; text-transform: uppercase; }
+</style>
+</head>
+<body>
+  <div class="card">
+    <img class="cover" src="cover.jpeg" alt="Hierba de pampas y velas">
+
+    <div class="body">
+      <div class="monogram">R &middot; M</div>
+      <div class="kicker">&iexcl;NOS CASAMOS!</div>
+      <h1>Ramon Cegarra<br><span class="amp">&amp;</span><br>Mahugriffel P&eacute;rez</h1>
+
+      <p class="verse">Con mucha ilusi&oacute;n y alegr&iacute;a, te invitamos a compartir con nosotros un dia muy especial, en el que uniremos nuestras vidas en matrimonio civil, dando inicio a una nueva y hermosa etapa de nuestra historia de amor.</p>
+
+      <div class="divider"><span>&hearts;</span></div>
+
+      <div class="date-row">
+        <span class="wd">MI&Eacute;RCOLES</span>
+        <span class="day">23</span>
+        <span class="wd">DICIEMBRE</span>
+      </div>
+      <div class="time-line">5:00 PM</div>
+      <div class="countdown" id="countdown">Faltan <b id="cd-days">–</b> d&iacute;as &middot; <b id="cd-hours">–</b> h &middot; <b id="cd-mins">–</b> min &middot; <b id="cd-secs">–</b> s</div>
+
+      <section>
+        <h2>El lugar</h2>
+        <div class="place">
+          <b>En nuestra casa</b><br>
+          <span class="addr">3804 Knotty Pine St, St. Cloud, Florida</span>
+          <p>La ceremonia se celebrar&aacute; al aire libre, en el jard&iacute;n de casa, en presencia de las personas m&aacute;s significativas de nuestras vidas.</p>
+          <p class="links">C&oacute;mo llegar: <a href="https://www.google.com/maps/search/?api=1&amp;query=3804+Knotty+Pine+St+St+Cloud+FL">3804 Knotty Pine St, St. Cloud, FL (Google Maps)</a><br>
+          <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Boda%20civil%20Ramon%20%26%20Mahugriffel&amp;dates=20261223T163000/20261223T193000&amp;ctz=America/New_York&amp;location=3804%20Knotty%20Pine%20St%2C%20St.%20Cloud%2C%20FL&amp;details=Ceremonia%20civil%20en%20casa%2C%20llegada%204%3A30%20PM">Agregar al calendario</a></p>
+        </div>
+      </section>
+
+      <section>
+        <h2>El programa</h2>
+        <div class="program">
+          <div class="prog-row">
+            <div class="prog-time">4:30 PM</div>
+            <div><h3>Llegada de invitados</h3><p>Llega a las 4:30 PM para estar presente antes de la ceremonia, tomarnos fotos y guardar un recuerdo juntos, sin contratiempos.</p></div>
+          </div>
+          <div class="prog-row">
+            <div class="prog-time">5:00 PM</div>
+            <div><h3>Ceremonia civil</h3><p>Una ceremonia breve, &iacute;ntima e inolvidable.</p></div>
+          </div>
+          <div class="prog-row">
+            <div class="prog-time">5:20 PM</div>
+            <div><h3>Celebraci&oacute;n en el jard&iacute;n</h3><p>Brindis, aperitivos y un momento de convivencia para compartir y conversar entre familia y amigos.</p></div>
+          </div>
+          <div class="prog-row">
+            <div class="prog-time">6:00 PM</div>
+            <div><h3>Corte de la torta</h3><p>Compartimos la torta de bodas y cerramos la ceremonia.</p></div>
+          </div>
+          <div class="prog-row">
+            <div class="prog-time">7:00 PM</div>
+            <div><h3>Karaoke y celebración</h3><p>Para quienes deseen quedarse, ¡todos bienvenidos! Bebidas, buena música, mucha diversión… y uno que otro mal cantante. La fiesta sigue hasta que el cuerpo aguante.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Detalles</h2>
+        <div class="details-grid">
+          <div class="detail-card">
+            <h3>Vestimenta</h3>
+            <p>Tipo c&oacute;ctel. La ceremonia es sobre el c&eacute;sped del jard&iacute;n: tenlo en cuenta para el calzado.</p>
+          </div>
+          <div class="detail-card">
+            <h3>Un festejo &iacute;ntimo</h3>
+            <p>Tu presencia har&aacute; que este momento sea a&uacute;n m&aacute;s significativo e inolvidable. &iexcl;Nos encantar&aacute; celebrar junto a ti nuestra felicidad!</p>
+          </div>
+        </div>
+      </section>
+
+      <div class="rsvp">
+        <h2>Confirma tu asistencia</h2>
+        <p>Por favor, confirma tu asistencia a trav&eacute;s de WhatsApp utilizando uno de los siguientes botones.</p>
+        <div class="wa-buttons">
+          <a class="wa-btn" href="https://wa.me/15093877151?text=%C2%A1Hola%20Ramon%20y%20Mahugriffel!%20Confirmo%20mi%20asistencia%20a%20su%20boda%20civil%20el%20mi%C3%A9rcoles%2023%20de%20diciembre%20de%202026%20a%20las%204%3A30%20PM%20en%20su%20casa.%0A%0A%C2%A1Nos%20vemos%20ah%C3%AD!">Confirmar con Ramon</a>
+          <a class="wa-btn" href="https://wa.me/14072192644?text=%C2%A1Hola%20Ramon%20y%20Mahugriffel!%20Confirmo%20mi%20asistencia%20a%20su%20boda%20civil%20el%20mi%C3%A9rcoles%2023%20de%20diciembre%20de%202026%20a%20las%204%3A30%20PM%20en%20su%20casa.%0A%0A%C2%A1Nos%20vemos%20ah%C3%AD!">Confirmar con Mahugriffel</a>
+        </div>
+        <p class="closing">&iexcl;Esperamos celebrar contigo! 🤍</p>
+      </div>
+
+      <footer>
+        <p class="wish">&iexcl;Te esperamos con mucha ilusi&oacute;n!</p>
+        <p class="names">RAMON &amp; MAHUGRIFFEL<br>DECEMBER 23, 2026</p>
+      </footer>
+    </div>
+  </div>
+
+<script>
+  (function () {
+    var target = new Date('2026-12-23T17:00:00-05:00').getTime();
+    var dEl = document.getElementById('cd-days');
+    var hEl = document.getElementById('cd-hours');
+    var mEl = document.getElementById('cd-mins');
+    var sEl = document.getElementById('cd-secs');
+    var wrap = document.getElementById('countdown');
+    function tick() {
+      var diff = target - Date.now();
+      if (diff <= 0) { wrap.innerHTML = '&iexcl;Hoy es el gran d&iacute;a!'; return; }
+      var d = Math.floor(diff / 86400000);
+      var h = Math.floor(diff % 86400000 / 3600000);
+      var m = Math.floor(diff % 3600000 / 60000);
+      var s = Math.floor(diff % 60000 / 1000);
+      dEl.textContent = d; hEl.textContent = h; mEl.textContent = m; sEl.textContent = s;
+    }
+    tick();
+    setInterval(tick, 1000);
+  })();
+</script>
+</body>
+</html>
